@@ -11,7 +11,6 @@ class CitySeeder extends Seeder
 {
     public function run(): void
     {
-        // cari province_id lewat kode provinsi, bukan angka ID langsung
         $province = Province::where('code', 'SUMSEL')->firstOrFail();
 
         City::create([
