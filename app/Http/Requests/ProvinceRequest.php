@@ -14,7 +14,6 @@ class ProvinceRequest extends FormRequest
 
     public function rules(): array
     {
-        // POST dan PUT wajib lengkap, PATCH boleh sebagian
         $wajib = $this->isMethod('patch') ? 'sometimes' : 'required';
 
         return [
